@@ -12,6 +12,7 @@ Projects I built while training as a data analyst (Mate academy Data Analyst cou
 | [A/B Testing: Statistical Significance](ab-testing/) | SQL, Python, Tableau | Significance of four conversion metrics across four A/B tests (two-proportion z-test) with an interactive dashboard |
 | [Exploratory Data Analysis: sales orders](eda-online-store/) | Python | Cleaning and merging three related tables, then analysis of categories, geography, sales channels, shipping time and sales trends |
 | [HR Analytics Dashboard](powerbi/) | Power BI | HR dashboard for 3,000 employees: engagement, satisfaction, work-life balance and performance by department and status |
+| [RFM Segmentation of Email-Engaged Accounts](rfm-email-segmentation/) | SQL, Python | RFM scoring of 4,463 email-engaged accounts, segments Top / Middle / Lost with recommended actions |
 | [SQL queries](sql/) | SQL (BigQuery) | Four queries with CTEs, window functions and `UNION ALL`: A/B test data preparation, continent metrics, email metrics view, monthly email share |
 
 ## Repository structure
@@ -21,6 +22,7 @@ e-commerce/        SQL + Python + Tableau
 ab-testing/        SQL + Python + Tableau
 eda-online-store/  Python notebook
 powerbi/           Power BI report (.pbix), PDF export and screenshot
+rfm-email-segmentation/  Python notebook (RFM on email activity)
 sql/               BigQuery queries, each with its own README
 ```
 
